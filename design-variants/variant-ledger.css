@@ -1,0 +1,8 @@
+/* Variant C — plain ledger. Loser in the candidate competition:
+   maximum rows visible, but no podium, no evidence strip above the
+   fold, so the margin-winning proof never reaches the screenshot. */
+body{font-size:12px;background:#fff}
+header{border-bottom:1px solid #999}
+.evidence,.podium{display:none}
+tbody td{padding:2px 6px}
+.kpi{background:#fff}

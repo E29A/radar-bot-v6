@@ -1,0 +1,8 @@
+/* Variant B — dark terminal. Loser in the candidate competition:
+   dense and striking, but small muted text on dark loses readability
+   at judging size and the evidence tables turn muddy. */
+:root{--ink:#e8eef4;--muted:#93a5b5;--line:#2a3a49;--bg:#0d151d;
+  --card:#14202c;--accent:#2fd4a7;--accent2:#e0a83c;--chip:#17352c;--warn:#3a2c14}
+thead th{background:#1a2a39}
+tbody tr:hover{background:#182837}
+.bar{background:#24384a}

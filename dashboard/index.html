@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar v6 — value-ranked pre-token board</title>
+<link rel="stylesheet" href="radar.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <h1>Token Radar <span>v6</span></h1>
+    <p>Pre-token protocols ranked by fitted implied value, with launch odds,
+       conformal ranges and a costed farm verdict on every row.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section class="evidence" id="evidence"></section>
+
+<section class="controls">
+  <input id="q" type="search" placeholder="Search protocol, category, chain">
+  <select id="cat"></select>
+  <select id="sort">
+    <option value="rank">Sort: implied value</option>
+    <option value="ev">Sort: expected value</option>
+    <option value="odds">Sort: launch odds</option>
+    <option value="net">Sort: net verdict</option>
+    <option value="tvl">Sort: TVL</option>
+  </select>
+  <label class="check"><input type="checkbox" id="watchOnly"> Watchlist only</label>
+  <span id="count"></span>
+</section>
+
+<main id="boardView">
+  <div class="podium" id="podium"></div>
+  <table>
+    <thead><tr>
+      <th>#</th><th>Protocol</th><th>Category</th><th>TVL</th><th>7d</th>
+      <th>Age</th><th>Implied value</th><th>P25–P75 range</th><th>Odds</th>
+      <th>Expected</th><th>Net / hr</th><th>Verdict</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="foot" id="foot"></p>
+</main>
+
+<main id="detailView" hidden></main>
+
+<script src="../data.js"></script>
+<script src="radar.js"></script>
+</body>
+</html>
